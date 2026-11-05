@@ -1,0 +1,14 @@
+Cowrie Honeypot Setup
+
+Terminal 1
+
+mkdir -p sri cd sri python -m venv demo source demo/bin/activate python
+-m pip install cowrie cowrie init cowrie start
+
+Terminal 2
+
+ssh -p 2222 root@127.0.0.1 Password: anything
+
+Terminal 1 (Log Monitoring)
+
+tail -f var/log/cowrie/cowrie.log
